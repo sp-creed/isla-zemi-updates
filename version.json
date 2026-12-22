@@ -1,7 +1,7 @@
 {
-  "version": 13,
-  "pck": "parches/v13.pck",
-  "sha256": "569afbbf53baed8e7ded559623182e29cf0b3fcf1caef8376950dec6d3afc66a",
+  "version": 14,
+  "pck": "parches/v14.pck",
+  "sha256": "ccb94d2064a46a0ec53037eedba4e5cf07d2b28b9de1cab142fbdd7de3f59c65",
   "apk_min": 10,
-  "notas": "v13: herramientas sin desgaste"
+  "notas": "v14: animación DS GAME al abrir"
 }
