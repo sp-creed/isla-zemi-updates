@@ -1,1 +1,7 @@
-{"version": 11, "pck": "parches/v11.pck", "sha256": "341dfaf6c066f8287b3b210af4a0cf4827164df05018e7752b49feaadc5e3209", "apk_min": 10, "notas": "v11: prueba de actualización automática"}
+{
+  "version": 12,
+  "pck": "parches/v12.pck",
+  "sha256": "5666e8f73015104d575b62d8d65922f01a0cfa4a01653cfd5d3bcc44e645351e",
+  "apk_min": 10,
+  "notas": "v12: puente por piezas, polea en tirolesa, cueva con cristales, guardado"
+}
