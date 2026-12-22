@@ -1,1 +1,1 @@
-{"version": 10, "pck": "", "sha256": "", "apk_min": 10, "notas": "v10: primera versión con actualización automática"}
+{"version": 11, "pck": "parches/v11.pck", "sha256": "341dfaf6c066f8287b3b210af4a0cf4827164df05018e7752b49feaadc5e3209", "apk_min": 10, "notas": "v11: prueba de actualización automática"}
