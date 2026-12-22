@@ -1,7 +1,7 @@
 {
-  "version": 14,
-  "pck": "parches/v14.pck",
-  "sha256": "ccb94d2064a46a0ec53037eedba4e5cf07d2b28b9de1cab142fbdd7de3f59c65",
+  "version": 15,
+  "pck": "parches/v15.pck",
+  "sha256": "114e9aa91e1b9c5d2d763400e1f8a4b710bbd1516e2b1cca595fc498887ca903",
   "apk_min": 10,
-  "notas": "v14: animación DS GAME al abrir"
+  "notas": "v15: el golpe va a lo que tienes de frente"
 }
