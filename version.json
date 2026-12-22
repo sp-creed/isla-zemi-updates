@@ -1,7 +1,7 @@
 {
-  "version": 12,
-  "pck": "parches/v12.pck",
-  "sha256": "5666e8f73015104d575b62d8d65922f01a0cfa4a01653cfd5d3bcc44e645351e",
+  "version": 13,
+  "pck": "parches/v13.pck",
+  "sha256": "569afbbf53baed8e7ded559623182e29cf0b3fcf1caef8376950dec6d3afc66a",
   "apk_min": 10,
-  "notas": "v12: puente por piezas, polea en tirolesa, cueva con cristales, guardado"
+  "notas": "v13: herramientas sin desgaste"
 }
