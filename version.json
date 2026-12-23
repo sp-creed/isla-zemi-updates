@@ -1,7 +1,7 @@
 {
-  "version": 16,
-  "pck": "",
-  "sha256": "",
-  "apk_min": 16,
-  "notas": "v16 Nova Island: hay que instalar el APK nuevo"
+  "version": 19,
+  "pck": "parches/v19.pck",
+  "sha256": "dbf0efb022dd5e165763a9dea52730521416f7b2dea9a15f671ba2c2def2820e",
+  "apk_min": 18,
+  "notas": "v19: inicio de sesion arreglado, diario de cierres y bosque mas liviano en calidad media"
 }
