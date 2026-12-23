@@ -1,7 +1,7 @@
 {
-  "version": 19,
-  "pck": "parches/v19.pck",
-  "sha256": "dbf0efb022dd5e165763a9dea52730521416f7b2dea9a15f671ba2c2def2820e",
+  "version": 20,
+  "pck": "parches/v20.pck",
+  "sha256": "2c9a55e5449d9c4b8851bc5a73466c5d56e74ae2bfd6e89e37cf8edd7b47da08",
   "apk_min": 18,
-  "notas": "v19: inicio de sesion arreglado, diario de cierres y bosque mas liviano en calidad media"
+  "notas": "v20: pantalla de entrada nueva centrada con la isla en vivo"
 }
