@@ -1,7 +1,1 @@
-{
-  "version": 20,
-  "pck": "parches/v20.pck",
-  "sha256": "2c9a55e5449d9c4b8851bc5a73466c5d56e74ae2bfd6e89e37cf8edd7b47da08",
-  "apk_min": 18,
-  "notas": "v20: pantalla de entrada nueva centrada con la isla en vivo"
-}
+{"version": 21, "pck": "parches/v21.pck", "sha256": "34d12b7adb8f6201fc39e839f3e1eca0e9c7f8551315932910b2fd12736e7762", "apk_min": 18, "notas": "v21: entrar con Google y arreglo del cierre al recoger"}
