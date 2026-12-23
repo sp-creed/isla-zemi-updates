@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Island · Entrar con Google</title>
+<style>
+  html,body{margin:0;height:100%;background:#04142a;color:#eee;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  body{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#0b2b4a 0%,#04142a 70%)}
+  .card{width:min(420px,88vw);text-align:center;padding:28px 24px;border-radius:24px;background:rgba(6,12,22,.82);border:2px solid rgba(255,184,64,.45)}
+  img{width:80%;max-width:320px}
+  h1{font-size:20px;margin:14px 0 6px} p{color:#9ea3ad;font-size:15px;margin:6px 0 18px}
+  button,a.btn{display:block;width:100%;box-sizing:border-box;border:0;border-radius:14px;padding:16px;font-size:18px;font-weight:600;cursor:pointer;text-decoration:none}
+  .g{background:#f5f5f5;color:#1a1a1e}.go{background:#ffb840;color:#1f1408;margin-top:12px}
+  .msg{min-height:22px;color:#ffc070;font-size:15px;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="logo.png" alt="Nova Island">
+  <h1 id="t">Entrar con tu cuenta de Google</h1>
+  <p id="s">Elige tu cuenta y luego vuelve al juego.</p>
+  <button class="g" id="b">Elegir cuenta de Google</button>
+  <a class="btn go" id="v" style="display:none" href="intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.dsgame.novaisland;end">Volver al juego</a>
+  <div class="msg" id="m"></div>
+</div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const app = initializeApp({ apiKey: "AIzaSyBqL9CcJSpR1-xn8xPjW6rp3JuF-AFmupY", authDomain: "nova-island-76fd8.firebaseapp.com", projectId: "nova-island-76fd8" });
+const auth = getAuth(app), db = getFirestore(app);
+const code = new URLSearchParams(location.search).get("c") || "";
+const m = document.getElementById("m");
+if (!/^[a-f0-9]{32}$/.test(code)) { m.textContent = "Abre esta página desde el botón de Google del juego."; document.getElementById("b").disabled = true; }
+document.getElementById("b").onclick = async () => {
+  m.textContent = "Abriendo Google...";
+  try {
+    const r = await signInWithPopup(auth, new GoogleAuthProvider());
+    const u = r.user;
+    await setDoc(doc(db, "logins", code), { uid: u.uid, email: u.email || "", nombre: u.displayName || "", refresh: u.refreshToken, t: serverTimestamp() });
+    document.getElementById("t").textContent = "¡Listo, " + (u.displayName || "jugador") + "!";
+    document.getElementById("s").textContent = "Ya puedes volver a Nova Island. El juego entra solo.";
+    document.getElementById("b").style.display = "none"; document.getElementById("v").style.display = "block"; m.textContent = "";
+  } catch (e) {
+    m.textContent = (e && e.code === "auth/popup-closed-by-user") ? "Cerraste la ventana. Toca de nuevo para elegir tu cuenta." : "No se pudo entrar: " + (e && e.code ? e.code : e);
+  }
+};
+</script>
+</body>
+</html>
