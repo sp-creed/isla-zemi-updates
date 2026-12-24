@@ -1,7 +1,24 @@
 {
-  "version": 32,
-  "pck": "parches/v32.pck",
-  "sha256": "01b98e0568079548e0645ce4269cc95dbfd648de719f0da9cfc9ad767723bc99",
+  "version": 33,
+  "pck": "parches/v33.pck",
+  "sha256": "1749dc188d7ccdfe35c99fbe8b91cc1e9eeaac37652b0d3e22c6b39840f8476d",
   "apk_min": 18,
-  "notas": "Invierno en la isla, pala con montículos y herramientas que se mejoran."
+  "notas": "Vestidor con personajes nuevos, tirolesa realista, hongos, fruta Lúmina y descargas por paquetes.",
+  "paquetes": {
+    "personajes": {
+      "pck": "paquetes/personajes-v33.pck",
+      "sha256": "ac1e53272cb47350d5d4141fc03a26d0998d8d7d2af5a9bad4c162fe229bcc96",
+      "mb": 13.9
+    },
+    "armas": {
+      "pck": "paquetes/armas-v33.pck",
+      "sha256": "8043a0ce1deee78a7036f2fbf235c5ff818d94f8ac62db8915eb58e50b892046",
+      "mb": 6.8
+    },
+    "vehiculos": {
+      "pck": "paquetes/vehiculos-v33.pck",
+      "sha256": "0979810837e231684b3e8b378cc462a0cb93032923f11ec2325c34f224bdf3df",
+      "mb": 2.6
+    }
+  }
 }
