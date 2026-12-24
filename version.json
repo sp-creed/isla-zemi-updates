@@ -1,1 +1,7 @@
-{"version": 30, "pck": "parches/v30.pck", "sha256": "3f15920f9d54a497eb7acc56244c4581c68b750f8cb4f10d9f1e5400a984947c", "apk_min": 18, "notas": "Bosque sin puntos negros, suelo más limpio en el teléfono, túneles y casas cerradas por dentro, y túneles de boca 1 a boca 2."}
+{
+ "version": 31,
+ "pck": "parches/v31.pck",
+ "sha256": "70e8045d44a0ae74454532ef417cefd72f42808e5087763b5d2ac2d276b57edc",
+ "apk_min": 18,
+ "notas": "Rangos de recursos, catalogo de construccion y ciclo de dia y noche de 24 minutos"
+}
