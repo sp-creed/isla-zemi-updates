@@ -1,9 +1,9 @@
 {
-  "version": 34,
-  "pck": "parches/v34.pck",
-  "sha256": "10831b83cd43f22d2a0109ebd0b94cfceac61cb3a934e7ef3b16c3d9531c6f87",
+  "version": 35,
+  "pck": "parches/v35.pck",
+  "sha256": "2707e1556b6261b7f03b7e2595f99c3f813e2aeba3c2c92a8f5d8c3e7c487e7a",
   "apk_min": 18,
-  "notas": "Lago con cueva perdida, nado real, traje de buzo de 5 minutos, fondo marino, edificios en la isla, zonas y obras nuevas.",
+  "notas": "Vestidor marca el personaje elegido, logo de carga sin cuadro y con el sol redondo.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
