@@ -1,9 +1,9 @@
 {
-  "version": 35,
-  "pck": "parches/v35.pck",
-  "sha256": "2707e1556b6261b7f03b7e2595f99c3f813e2aeba3c2c92a8f5d8c3e7c487e7a",
+  "version": 36,
+  "pck": "parches/v36.pck",
+  "sha256": "adb9c088c98ed94fe061ffba3bc7c91c656cfb076d1b80239ee3e57097bdd6da",
   "apk_min": 18,
-  "notas": "Vestidor marca el personaje elegido, logo de carga sin cuadro y con el sol redondo.",
+  "notas": "Cámara al hombro y mira de anillo en el centro: verde en recursos, roja en jugadores.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
