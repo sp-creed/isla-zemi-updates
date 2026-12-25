@@ -1,9 +1,9 @@
 {
-  "version": 33,
-  "pck": "parches/v33.pck",
-  "sha256": "1749dc188d7ccdfe35c99fbe8b91cc1e9eeaac37652b0d3e22c6b39840f8476d",
+  "version": 34,
+  "pck": "parches/v34.pck",
+  "sha256": "10831b83cd43f22d2a0109ebd0b94cfceac61cb3a934e7ef3b16c3d9531c6f87",
   "apk_min": 18,
-  "notas": "Vestidor con personajes nuevos, tirolesa realista, hongos, fruta Lúmina y descargas por paquetes.",
+  "notas": "Lago con cueva perdida, nado real, traje de buzo de 5 minutos, fondo marino, edificios en la isla, zonas y obras nuevas.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
