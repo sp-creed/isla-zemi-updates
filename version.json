@@ -1,9 +1,9 @@
 {
-  "version": 36,
-  "pck": "parches/v36.pck",
-  "sha256": "adb9c088c98ed94fe061ffba3bc7c91c656cfb076d1b80239ee3e57097bdd6da",
+  "version": 37,
+  "pck": "parches/v37.pck",
+  "sha256": "9323aee5be4b36833c7ee30b93f57e131e7ea73f80a71fc66ba170e6b9fa1b70",
   "apk_min": 18,
-  "notas": "Cámara al hombro y mira de anillo en el centro: verde en recursos, roja en jugadores.",
+  "notas": "Carga sin pantalla congelada, descargas con avance, el agua frena la caída y mira ámbar en recursos bloqueados.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
