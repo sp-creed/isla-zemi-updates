@@ -1,9 +1,9 @@
 {
-  "version": 37,
-  "pck": "parches/v37.pck",
-  "sha256": "9323aee5be4b36833c7ee30b93f57e131e7ea73f80a71fc66ba170e6b9fa1b70",
+  "version": 39,
+  "pck": "parches/v39.pck",
+  "sha256": "48c65efd256018fe4d82dffb513b2dc6f1ca6dbb3e7ed136545f35fbfaf83dfc",
   "apk_min": 18,
-  "notas": "Carga sin pantalla congelada, descargas con avance, el agua frena la caída y mira ámbar en recursos bloqueados.",
+  "notas": "Granja de huevos, Huevera y Paintball, prisión, vehículos, asistentes, Zemí y menús nuevos.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
