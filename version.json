@@ -1,9 +1,9 @@
 {
- "version": 42,
- "pck": "parches/v42.pck",
- "sha256": "1144f78874747f6e8d3f5fc8983bbc4a4c8a245e701216f6f4a55ec56d0867a8",
+ "version": 43,
+ "pck": "parches/v43.pck",
+ "sha256": "1c5083f286007b231ca7bdd668b54f6b68ae81c1fb73657fb8b9f88f9d80494b",
  "apk_min": 18,
- "notas": "Modo selección con el mando: VIEW y te mueves por todos los botones.",
+ "notas": "Tu partida vuelve al entrar a tu cuenta y ya no se pierde al cerrar sesión.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -22,9 +22,9 @@
   }
  },
  "pc": {
-  "version": 4200,
-  "pck": "parches/pc-v4200.pck",
-  "sha256": "9076f769f8b9352dd27fad11976b842fbe07fdd497acf73165b1c0d9e7a61b94",
+  "version": 4300,
+  "pck": "parches/pc-v4300.pck",
+  "sha256": "3182234219eb5d6813180321f81af5bfd064cf3e4eb0ec74a8872bc447d560e7",
   "base_min": 41
  }
 }
