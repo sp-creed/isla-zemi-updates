@@ -1,9 +1,9 @@
 {
-  "version": 40,
-  "pck": "parches/v40.pck",
-  "sha256": "514d73fa102554af0ade9a2887bd3b04b838ceb60975deba478515fb53ce1284",
+  "version": 41,
+  "pck": "parches/v41.pck",
+  "sha256": "ea84dc80dcea9cbbc0d26b485139f05e348d9ce103bda24cde757871ce5e5c03",
   "apk_min": 18,
-  "notas": "Tarjeta del jugador, skins, tiendas fijas, refugio con mejoras, hospital, robots con rutina, garaje propio, rover y mini nave, Nerf, túneles por piezas, íconos de color y habilidades que se ven.",
+  "notas": "Portales en pareja que flotan (privados, públicos o de pago), puentes desde cualquier punto, cercas y plataformas en cualquier superficie, orientar la pieza con botones, mando Xbox/PlayStation, arreglos del mar, la cueva, las casas, el mercado y los botones.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
@@ -20,5 +20,11 @@
       "sha256": "0979810837e231684b3e8b378cc462a0cb93032923f11ec2325c34f224bdf3df",
       "mb": 2.6
     }
+  },
+  "pc": {
+    "version": 4101,
+    "pck": "parches/pc-v4101.pck",
+    "sha256": "996b2cba522e7c7536f2f6fadc971aed9401b3cbd42be103dd54d58b5a6d7fc9",
+    "base_min": 41
   }
 }
