@@ -1,30 +1,30 @@
 {
-  "version": 41,
-  "pck": "parches/v41.pck",
-  "sha256": "ea84dc80dcea9cbbc0d26b485139f05e348d9ce103bda24cde757871ce5e5c03",
-  "apk_min": 18,
-  "notas": "Portales en pareja que flotan (privados, públicos o de pago), puentes desde cualquier punto, cercas y plataformas en cualquier superficie, orientar la pieza con botones, mando Xbox/PlayStation, arreglos del mar, la cueva, las casas, el mercado y los botones.",
-  "paquetes": {
-    "personajes": {
-      "pck": "paquetes/personajes-v33.pck",
-      "sha256": "ac1e53272cb47350d5d4141fc03a26d0998d8d7d2af5a9bad4c162fe229bcc96",
-      "mb": 13.9
-    },
-    "armas": {
-      "pck": "paquetes/armas-v33.pck",
-      "sha256": "8043a0ce1deee78a7036f2fbf235c5ff818d94f8ac62db8915eb58e50b892046",
-      "mb": 6.8
-    },
-    "vehiculos": {
-      "pck": "paquetes/vehiculos-v33.pck",
-      "sha256": "0979810837e231684b3e8b378cc462a0cb93032923f11ec2325c34f224bdf3df",
-      "mb": 2.6
-    }
+ "version": 42,
+ "pck": "parches/v42.pck",
+ "sha256": "1144f78874747f6e8d3f5fc8983bbc4a4c8a245e701216f6f4a55ec56d0867a8",
+ "apk_min": 18,
+ "notas": "Modo selección con el mando: VIEW y te mueves por todos los botones.",
+ "paquetes": {
+  "personajes": {
+   "pck": "paquetes/personajes-v33.pck",
+   "sha256": "ac1e53272cb47350d5d4141fc03a26d0998d8d7d2af5a9bad4c162fe229bcc96",
+   "mb": 13.9
   },
-  "pc": {
-    "version": 4101,
-    "pck": "parches/pc-v4101.pck",
-    "sha256": "996b2cba522e7c7536f2f6fadc971aed9401b3cbd42be103dd54d58b5a6d7fc9",
-    "base_min": 41
+  "armas": {
+   "pck": "paquetes/armas-v33.pck",
+   "sha256": "8043a0ce1deee78a7036f2fbf235c5ff818d94f8ac62db8915eb58e50b892046",
+   "mb": 6.8
+  },
+  "vehiculos": {
+   "pck": "paquetes/vehiculos-v33.pck",
+   "sha256": "0979810837e231684b3e8b378cc462a0cb93032923f11ec2325c34f224bdf3df",
+   "mb": 2.6
   }
+ },
+ "pc": {
+  "version": 4200,
+  "pck": "parches/pc-v4200.pck",
+  "sha256": "9076f769f8b9352dd27fad11976b842fbe07fdd497acf73165b1c0d9e7a61b94",
+  "base_min": 41
+ }
 }
