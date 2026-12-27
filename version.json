@@ -1,9 +1,9 @@
 {
- "version": 43,
- "pck": "parches/v43.pck",
- "sha256": "1c5083f286007b231ca7bdd668b54f6b68ae81c1fb73657fb8b9f88f9d80494b",
+ "version": 44,
+ "pck": "parches/v44.pck",
+ "sha256": "553896dc4aa89b7c6ad4d3b3d9079ee171cd9dd931e29f319e9b14e04ed59543",
  "apk_min": 18,
- "notas": "Tu partida vuelve al entrar a tu cuenta y ya no se pierde al cerrar sesión.",
+ "notas": "Botón Desatascar en Ajustes, Controles: te saca a terreno abierto.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -22,9 +22,9 @@
   }
  },
  "pc": {
-  "version": 4300,
-  "pck": "parches/pc-v4300.pck",
-  "sha256": "3182234219eb5d6813180321f81af5bfd064cf3e4eb0ec74a8872bc447d560e7",
+  "version": 4400,
+  "pck": "parches/pc-v4400.pck",
+  "sha256": "d1b49fd9040db324f3c8ddd794237464068b1003efbce2fc860658438edb2571",
   "base_min": 41
  }
 }
