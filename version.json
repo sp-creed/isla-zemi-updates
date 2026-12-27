@@ -1,9 +1,9 @@
 {
-  "version": 39,
-  "pck": "parches/v39.pck",
-  "sha256": "48c65efd256018fe4d82dffb513b2dc6f1ca6dbb3e7ed136545f35fbfaf83dfc",
+  "version": 40,
+  "pck": "parches/v40.pck",
+  "sha256": "514d73fa102554af0ade9a2887bd3b04b838ceb60975deba478515fb53ce1284",
   "apk_min": 18,
-  "notas": "Granja de huevos, Huevera y Paintball, prisión, vehículos, asistentes, Zemí y menús nuevos.",
+  "notas": "Tarjeta del jugador, skins, tiendas fijas, refugio con mejoras, hospital, robots con rutina, garaje propio, rover y mini nave, Nerf, túneles por piezas, íconos de color y habilidades que se ven.",
   "paquetes": {
     "personajes": {
       "pck": "paquetes/personajes-v33.pck",
