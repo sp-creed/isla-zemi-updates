@@ -1,9 +1,9 @@
 {
- "version": 45,
- "pck": "parches/v45.pck",
- "sha256": "19e9a415eddba7fd7dd5ac667dca585f96c6f54524f06416a40c5be20710d4fe",
+ "version": 46,
+ "pck": "parches/v46.pck",
+ "sha256": "5a3802ef370596e00a8a8786e1bec91b131ab38ce306eca0b1acf212de323dce",
  "apk_min": 18,
- "notas": "12 sitios de trabajo con su explanada y muelle de pesca; tu robot trabaja solo y cobras al terminar. Mar de 25 m con niebla, rocas nuevas, sombras suaves y Créditos en Ajustes.",
+ "notas": "Puertas a Atlantis, Aether e Ignis por nivel; Centinelas Nova y la cápsula de la Prisión Nova; Reloj Nova; mover, quitar y vender obras; cercas sobre puentes y plataformas; arreglos de nado y cristales.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -22,9 +22,9 @@
   }
  },
  "pc": {
-  "version": 4500,
-  "pck": "parches/pc-v4500.pck",
-  "sha256": "0a21e6e32d37cdb53927f090ea447ca5d6312f80e5792131862a05ade0b4774f",
+  "version": 4600,
+  "pck": "parches/pc-v4600.pck",
+  "sha256": "d4454e1f804c939c1b44554dbf705c4ed9229912ec4eb6bfadc801ab9a364860",
   "base_min": 41
  }
 }
