@@ -1,9 +1,9 @@
 {
- "version": 44,
- "pck": "parches/v44.pck",
- "sha256": "553896dc4aa89b7c6ad4d3b3d9079ee171cd9dd931e29f319e9b14e04ed59543",
+ "version": 45,
+ "pck": "parches/v45.pck",
+ "sha256": "19e9a415eddba7fd7dd5ac667dca585f96c6f54524f06416a40c5be20710d4fe",
  "apk_min": 18,
- "notas": "Botón Desatascar en Ajustes, Controles: te saca a terreno abierto.",
+ "notas": "12 sitios de trabajo con su explanada y muelle de pesca; tu robot trabaja solo y cobras al terminar. Mar de 25 m con niebla, rocas nuevas, sombras suaves y Créditos en Ajustes.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -22,9 +22,9 @@
   }
  },
  "pc": {
-  "version": 4400,
-  "pck": "parches/pc-v4400.pck",
-  "sha256": "d1b49fd9040db324f3c8ddd794237464068b1003efbce2fc860658438edb2571",
+  "version": 4500,
+  "pck": "parches/pc-v4500.pck",
+  "sha256": "0a21e6e32d37cdb53927f090ea447ca5d6312f80e5792131862a05ade0b4774f",
   "base_min": 41
  }
 }
