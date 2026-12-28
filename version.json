@@ -1,9 +1,9 @@
 {
- "version": 46,
- "pck": "parches/v46.pck",
- "sha256": "5a3802ef370596e00a8a8786e1bec91b131ab38ce306eca0b1acf212de323dce",
+ "version": 47,
+ "pck": "parches/v47.pck",
+ "sha256": "35cd62d2d4019a257f14c2a3e92a93ffd7a9232dcb2f9e7378e0b4b1938322d0",
  "apk_min": 18,
- "notas": "Puertas a Atlantis, Aether e Ignis por nivel; Centinelas Nova y la cápsula de la Prisión Nova; Reloj Nova; mover, quitar y vender obras; cercas sobre puentes y plataformas; arreglos de nado y cristales.",
+ "notas": "Tu partida protegida: no se reemplaza con una vacía ni entre teléfono y PC, con copias de respaldo y Recuperar en Ajustes > Cuenta. En la PC, Esc suelta el mouse y un clic lo vuelve a tomar.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -22,9 +22,9 @@
   }
  },
  "pc": {
-  "version": 4600,
-  "pck": "parches/pc-v4600.pck",
-  "sha256": "d4454e1f804c939c1b44554dbf705c4ed9229912ec4eb6bfadc801ab9a364860",
+  "version": 4700,
+  "pck": "parches/pc-v4700.pck",
+  "sha256": "eedb7c0b2c3269e7f455c1dfaeb82c8bdf59118833f50b12290ba94b662a28e3",
   "base_min": 41
  }
 }
