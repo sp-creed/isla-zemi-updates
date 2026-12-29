@@ -1,9 +1,9 @@
 {
- "version": 47,
- "pck": "parches/v47.pck",
- "sha256": "35cd62d2d4019a257f14c2a3e92a93ffd7a9232dcb2f9e7378e0b4b1938322d0",
+ "version": 48,
+ "pck": "parches/v48.pck",
+ "sha256": "7483ef45536fe865b32a3647332b798b288dba61265ae589e55d54571b698dda",
  "apk_min": 18,
- "notas": "Tu partida protegida: no se reemplaza con una vacía ni entre teléfono y PC, con copias de respaldo y Recuperar en Ajustes > Cuenta. En la PC, Esc suelta el mouse y un clic lo vuelve a tomar.",
+ "notas": "Entrada al Reino de los Aires, antesala para jugar en dúo o grupo, misiones del día, desafíos de la semana e historia de la temporada, rangos de Explorador a Arconte, patineta, dron, purga, teletransporte y vestidor nuevo.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -11,20 +11,25 @@
    "mb": 13.9
   },
   "armas": {
-   "pck": "paquetes/armas-v33.pck",
-   "sha256": "8043a0ce1deee78a7036f2fbf235c5ff818d94f8ac62db8915eb58e50b892046",
-   "mb": 6.8
+   "pck": "paquetes/armas-v48.pck",
+   "sha256": "3b5f61eadcc5bd7c282bf11e117f6ba9968a7cc973df239fbc8309e08d50917b",
+   "mb": 4.4
   },
   "vehiculos": {
    "pck": "paquetes/vehiculos-v33.pck",
    "sha256": "0979810837e231684b3e8b378cc462a0cb93032923f11ec2325c34f224bdf3df",
    "mb": 2.6
+  },
+  "traje_hd": {
+   "pck": "paquetes/traje_hd-v48.pck",
+   "sha256": "5b45caa7121f57dbd86f329b935562c6b19e8661666ab3e02a7d9fcf7f797c83",
+   "mb": 6.4
   }
  },
  "pc": {
-  "version": 4700,
-  "pck": "parches/pc-v4700.pck",
-  "sha256": "eedb7c0b2c3269e7f455c1dfaeb82c8bdf59118833f50b12290ba94b662a28e3",
+  "version": 4800,
+  "pck": "parches/pc-v4800.pck",
+  "sha256": "6cac24e6ebf3e20ce41a81a2d72b0d6aa539542663a20968efb1b995f09340ab",
   "base_min": 41
  }
 }
