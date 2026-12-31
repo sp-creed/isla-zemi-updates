@@ -1,9 +1,9 @@
 {
- "version": 49,
- "pck": "parches/v49.pck",
- "sha256": "d73e5dc3655aea1897747bf648d850b43d1b9f47bc3e87b383d1e0bed2821439",
+ "version": 50,
+ "pck": "parches/v50.pck",
+ "sha256": "56d070ba6c548f6ac4f20cd738239a78b7d7d642fbb78ff404e91881399bff03",
  "apk_min": 18,
- "notas": "Movimiento vivo: todos los avatares caminan, corren y saltan con un esqueleto nuevo y agarran con las manos lo que llevan (herramientas, armas y dulces). Reliquias, brújula de colores, aturdir y reanimar, avatar que queda apagado, buzón como pensamiento, entrada con fuego y 8 armas dulces.",
+ "notas": "Nueva llegada a la isla con títulos dorados, nubes, arena y rayos de luz; vender recursos en la tienda; modo Survival; misiones a pantalla completa; barra de abajo más grande.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -27,9 +27,9 @@
   }
  },
  "pc": {
-  "version": 4900,
-  "pck": "parches/pc-v4900.pck",
-  "sha256": "5370890b0b7314d808e229f73de126067f57f66811c99018e473bb6561978a18",
+  "version": 5000,
+  "pck": "parches/pc-v5000.pck",
+  "sha256": "efd9e9c530cca5c98c68b7ff8f093e037fe3bdae412caf7798cf4a113b1369cc",
   "base_min": 41
  }
 }
