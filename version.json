@@ -1,9 +1,9 @@
 {
- "version": 48,
- "pck": "parches/v48.pck",
- "sha256": "7483ef45536fe865b32a3647332b798b288dba61265ae589e55d54571b698dda",
+ "version": 49,
+ "pck": "parches/v49.pck",
+ "sha256": "d73e5dc3655aea1897747bf648d850b43d1b9f47bc3e87b383d1e0bed2821439",
  "apk_min": 18,
- "notas": "Entrada al Reino de los Aires, antesala para jugar en dúo o grupo, misiones del día, desafíos de la semana e historia de la temporada, rangos de Explorador a Arconte, patineta, dron, purga, teletransporte y vestidor nuevo.",
+ "notas": "Movimiento vivo: todos los avatares caminan, corren y saltan con un esqueleto nuevo y agarran con las manos lo que llevan (herramientas, armas y dulces). Reliquias, brújula de colores, aturdir y reanimar, avatar que queda apagado, buzón como pensamiento, entrada con fuego y 8 armas dulces.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -27,9 +27,9 @@
   }
  },
  "pc": {
-  "version": 4800,
-  "pck": "parches/pc-v4800.pck",
-  "sha256": "6cac24e6ebf3e20ce41a81a2d72b0d6aa539542663a20968efb1b995f09340ab",
+  "version": 4900,
+  "pck": "parches/pc-v4900.pck",
+  "sha256": "5370890b0b7314d808e229f73de126067f57f66811c99018e473bb6561978a18",
   "base_min": 41
  }
 }
