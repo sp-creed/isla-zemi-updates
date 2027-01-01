@@ -1,9 +1,9 @@
 {
- "version": 50,
- "pck": "parches/v50.pck",
- "sha256": "56d070ba6c548f6ac4f20cd738239a78b7d7d642fbb78ff404e91881399bff03",
+ "version": 51,
+ "pck": "parches/v51.pck",
+ "sha256": "3347be4e2452d535407d024206137ef3096e46775521a663eb8eefe9e8f885a8",
  "apk_min": 18,
- "notas": "Nueva llegada a la isla con títulos dorados, nubes, arena y rayos de luz; vender recursos en la tienda; modo Survival; misiones a pantalla completa; barra de abajo más grande.",
+ "notas": "Música nueva en el lobby y sonidos en toda la isla; primer día con la Guía Nova y sus premios; mapa gratis en el Faro; vehículos con suspensión; hierba más suave de cerca.",
  "paquetes": {
   "personajes": {
    "pck": "paquetes/personajes-v33.pck",
@@ -27,9 +27,9 @@
   }
  },
  "pc": {
-  "version": 5000,
-  "pck": "parches/pc-v5000.pck",
-  "sha256": "efd9e9c530cca5c98c68b7ff8f093e037fe3bdae412caf7798cf4a113b1369cc",
+  "version": 5100,
+  "pck": "parches/pc-v5100.pck",
+  "sha256": "8ad9fae63adfa69f2d68ca1480d27451de14b570082732952398b3f89b641a5c",
   "base_min": 41
  }
 }
